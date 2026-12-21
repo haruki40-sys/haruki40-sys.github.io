@@ -29,7 +29,11 @@ async function show(){
       <div class="shots">${c.shots.map(shot).join('')}</div></section>`).join('')}
     ${diary.quotes?.length?`<div class="quotes"><h2>그때의 한마디</h2>${diary.quotes.map(q=>'<blockquote>'+esc(q)+'</blockquote>').join('')}<p class="note">공략을 요청했던 대화에서 발췌.</p></div>`:''}
     <div class="review">${diary.remaining?.length?`<div><h3>아직 남은 도전</h3><p>${diary.remaining.map(esc).join('<br>')}</p></div>`:''}
-    <div><h3>나의 평가</h3><p>평점 · ${esc(rating(game))}<br>클리어 소감 · ${esc(diary.review||'미기입')}</p></div></div>
+    <div><h3>나의 평가</h3><p class="score">평점 · ${esc(rating(game))}</p>
+      ${diary.oneLine?`<p class="one-line"><b>한줄평</b> · ${esc(diary.oneLine)}</p>`:''}</div>
+      <div class="clear-review"><h3>클리어 소감</h3>
+        ${(diary.review||'미기입').split(/\n\n+/).map(p=>'<p>'+esc(p)+'</p>').join('')}
+      </div></div>
     <p class="note">스크린샷 ${diary.chapters.flatMap(c=>c.shots).length}장 · 사진을 누르면 원본을 볼 수 있습니다.</p></main>`
   bindViewer()
 }
