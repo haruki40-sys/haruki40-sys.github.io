@@ -81,3 +81,5 @@ main{padding:0 16px 35px}
 .clear-review{grid-column:1/-1}
 .clear-review p{max-width:52em;line-height:1.9;font-size:16px;color:var(--ink)}
 .clear-review p+p{margin-top:1em}
+
+.theme{font-size:18px;font-weight:bold;color:var(--gold);margin:0 0 12px}.shot-group h3{color:var(--gold);font-size:16px;margin:20px 0 10px}.shot-group .shot img{aspect-ratio:20/9}

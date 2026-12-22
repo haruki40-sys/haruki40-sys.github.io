@@ -11,5 +11,19 @@
     "status": "본편 A엔딩 클리어",
     "rating": "★★★★★ 5.0 / 5.0",
     "cover": "42"
+  },
+  {
+    "id": "chrono-trigger",
+    "title": "크로노 트리거",
+    "english": "CHRONO TRIGGER",
+    "year": 2026,
+    "release": 1995,
+    "releaseLabel": "1995년 (SFC 원작)",
+    "platform": "Android 스마트폰",
+    "period": null,
+    "capturePeriod": "2022-11-21 ~ 2026-11-10",
+    "status": "본편 클리어",
+    "rating": null,
+    "cover": "shot-065"
   }
 ]

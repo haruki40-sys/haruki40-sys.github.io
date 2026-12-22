@@ -1,7 +1,7 @@
 import {read,esc,cover,period,rating} from './shared.js'
 const list=document.querySelector('#games')
 function card(g){
-  const facts=[['출시',g.release+'년'],['플랫폼',g.platform],['플레이 기간',period(g)],['평점',rating(g)]]
+  const facts=[['출시',g.releaseLabel || g.release+'년'],['플랫폼',g.platform],['플레이 기간',period(g)],['평점',rating(g)]]
   return `<a class="card" href="entry.html?game=${encodeURIComponent(g.id)}">
     <img src="${cover(g)}" alt="">
     <div class="info"><small>${esc(g.english)}</small><h3>${esc(g.title)}</h3>
