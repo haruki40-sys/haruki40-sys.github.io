@@ -26,7 +26,7 @@ async function show(){
     <nav class="toc" aria-label="일기 목차">${diary.chapters.map((c,i)=>`<a href="#chapter-${i+1}">${esc(c.title)}</a>`).join('')}</nav>
     ${diary.chapters.map((c,i)=>`<section class="chapter" id="chapter-${i+1}">
       <div class="chapterhead"><div class="period">${esc(c.period)}</div><div><h2>${esc(c.title)}</h2><p>${esc(c.body)}</p></div></div>
-      ${c.groups?.length?c.groups.map(group=>`<div class="shot-group"><h3>${esc(group.title)}</h3><div class="shots">${group.ids.map(id=>shot(c.shots.find(s=>s.id===id))).join('')}</div></div>`).join(''):`<div class="shots">${c.shots.map(shot).join('')}</div>`}</section>`).join('')}
+      ${c.groups?.length?c.groups.map(group=>`<div class="shot-group"><h3>${esc(group.title)}</h3><div class="shots">${group.ids.map(id=>shot(c.shots.find(s=>s.id===id))).join('')}</div></div>`).join(''):`<div class="shots">${c.shots.map(shot).join('')}</div>`}${c.quotes?.length?`<div class="chapter-quotes"><h3>그때의 대화</h3>${c.quotes.map(q=>'<blockquote>'+esc(q)+'</blockquote>').join('')}</div>`:''}</section>`).join('')}
     ${diary.quotes?.length?`<div class="quotes"><h2>그때의 한마디</h2>${diary.quotes.map(q=>'<blockquote>'+esc(q)+'</blockquote>').join('')}<p class="note">${esc(diary.quoteNote || '공략을 요청했던 대화에서 발췌.')}</p></div>`:''}
     <div class="review">${diary.remaining?.length?`<div><h3>아직 남은 도전</h3><p>${diary.remaining.map(esc).join('<br>')}</p></div>`:''}
     <div><h3>나의 평가</h3><p class="score">평점 · ${esc(rating(game))}</p>

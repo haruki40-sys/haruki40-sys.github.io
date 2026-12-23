@@ -25,5 +25,18 @@
     "status": "본편 클리어",
     "rating": "★★★★★ 5.0 / 5.0",
     "cover": "shot-065"
+  },
+  {
+    "id": "zelda-a-link-to-the-past",
+    "title": "젤다의 전설 신들의 트라이포스",
+    "english": "THE LEGEND OF ZELDA: A LINK TO THE PAST",
+    "year": 2026,
+    "release": 1991,
+    "platform": "SFC",
+    "period": null,
+    "capturePeriod": "2026-11-11 ~ 2026-11-18",
+    "status": "본편 클리어",
+    "rating": "★★★★★ 5.0 / 5.0",
+    "cover": "shot-005"
   }
 ]
