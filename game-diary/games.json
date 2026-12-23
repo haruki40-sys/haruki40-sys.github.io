@@ -64,5 +64,18 @@
     "status": "본편 클리어",
     "rating": "★★★★★ 5.0 / 5.0",
     "cover": "shot-018"
+  },
+  {
+    "id": "castlevania-symphony-of-the-night",
+    "title": "악마성 드라큘라 X: 월하의 야상곡",
+    "english": "CASTLEVANIA: SYMPHONY OF THE NIGHT",
+    "year": 2026,
+    "release": 2020,
+    "platform": "Android",
+    "period": null,
+    "capturePeriod": "2026-11-23 ~ 2026-11-26",
+    "status": "본편 클리어 (드라큘라 격파 엔딩)",
+    "rating": "★★★★★ 5.0 / 5.0",
+    "cover": "shot-001"
   }
 ]
