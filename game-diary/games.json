@@ -38,5 +38,18 @@
     "status": "본편 클리어",
     "rating": "★★★★★ 5.0 / 5.0",
     "cover": "shot-005"
+  },
+  {
+    "id": "mega-man-7",
+    "title": "록맨7",
+    "english": "MEGA MAN 7",
+    "year": 2026,
+    "release": 1995,
+    "platform": "SFC/SNES",
+    "period": null,
+    "capturePeriod": "2026-11-19 ~ 2026-11-22",
+    "status": "본편 클리어",
+    "rating": "★★★★★ 5.0 / 5.0",
+    "cover": "shot-008"
   }
 ]
